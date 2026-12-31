@@ -1,0 +1,44 @@
+{
+ "name": "RaahKharch Ocean Ghat",
+ "dataColors": [
+  "#5EEAD4",
+  "#7DD3FC",
+  "#FDE68A",
+  "#A5B4FC",
+  "#FDA4AF",
+  "#86EFAC"
+ ],
+ "background": "#041C2C",
+ "foreground": "#FFFFFF",
+ "tableAccent": "#5EEAD4",
+ "visualStyles": {
+  "page": {
+   "*": {
+    "background": [
+     {
+      "color": {
+       "solid": {
+        "color": "#041C2C"
+       }
+      },
+      "transparency": 0
+     }
+    ]
+   }
+  },
+  "*": {
+   "*": {
+    "background": [
+     {
+      "color": {
+       "solid": {
+        "color": "#041C2C"
+       }
+      },
+      "transparency": 0
+     }
+    ]
+   }
+  }
+ }
+}

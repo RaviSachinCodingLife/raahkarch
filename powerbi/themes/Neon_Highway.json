@@ -1,0 +1,44 @@
+{
+ "name": "RaahKharch Neon Highway",
+ "dataColors": [
+  "#A3E635",
+  "#F472B6",
+  "#22D3EE",
+  "#8B5CF6",
+  "#FBBF24",
+  "#60A5FA"
+ ],
+ "background": "#0D0B2B",
+ "foreground": "#FFFFFF",
+ "tableAccent": "#A3E635",
+ "visualStyles": {
+  "page": {
+   "*": {
+    "background": [
+     {
+      "color": {
+       "solid": {
+        "color": "#0D0B2B"
+       }
+      },
+      "transparency": 0
+     }
+    ]
+   }
+  },
+  "*": {
+   "*": {
+    "background": [
+     {
+      "color": {
+       "solid": {
+        "color": "#0D0B2B"
+       }
+      },
+      "transparency": 0
+     }
+    ]
+   }
+  }
+ }
+}

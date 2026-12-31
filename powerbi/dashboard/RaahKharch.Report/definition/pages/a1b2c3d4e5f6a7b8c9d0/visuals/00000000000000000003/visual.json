@@ -1,0 +1,37 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "00000000000000000003",
+ "position": {
+  "x": 650,
+  "y": 20,
+  "z": 3,
+  "width": 295,
+  "height": 130,
+  "tabOrder": 3
+ },
+ "visual": {
+  "visualType": "cardVisual",
+  "query": {
+   "queryState": {
+    "Data": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "trips"
+          }
+         },
+         "Property": "Total UPI Toll"
+        }
+       },
+       "queryRef": "trips.Total UPI Toll",
+       "nativeQueryRef": "Total UPI Toll"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

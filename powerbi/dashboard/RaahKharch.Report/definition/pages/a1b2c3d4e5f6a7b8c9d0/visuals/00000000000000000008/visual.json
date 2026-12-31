@@ -1,0 +1,37 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "00000000000000000008",
+ "position": {
+  "x": 970,
+  "y": 515,
+  "z": 8,
+  "width": 290,
+  "height": 190,
+  "tabOrder": 8
+ },
+ "visual": {
+  "visualType": "slicer",
+  "query": {
+   "queryState": {
+    "Values": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "vehicles"
+          }
+         },
+         "Property": "Vehicle"
+        }
+       },
+       "queryRef": "vehicles.Vehicle",
+       "nativeQueryRef": "Vehicle"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

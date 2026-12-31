@@ -1,0 +1,44 @@
+{
+ "name": "RaahKharch Sunset Drive",
+ "dataColors": [
+  "#FDBA74",
+  "#F9A8D4",
+  "#FDE047",
+  "#FB7185",
+  "#C4B5FD",
+  "#5EEAD4"
+ ],
+ "background": "#2A0E1F",
+ "foreground": "#FFFFFF",
+ "tableAccent": "#FDBA74",
+ "visualStyles": {
+  "page": {
+   "*": {
+    "background": [
+     {
+      "color": {
+       "solid": {
+        "color": "#2A0E1F"
+       }
+      },
+      "transparency": 0
+     }
+    ]
+   }
+  },
+  "*": {
+   "*": {
+    "background": [
+     {
+      "color": {
+       "solid": {
+        "color": "#2A0E1F"
+       }
+      },
+      "transparency": 0
+     }
+    ]
+   }
+  }
+ }
+}

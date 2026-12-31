@@ -1,0 +1,55 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "00000000000000000005",
+ "position": {
+  "x": 20,
+  "y": 170,
+  "z": 5,
+  "width": 610,
+  "height": 330,
+  "tabOrder": 5
+ },
+ "visual": {
+  "visualType": "clusteredColumnChart",
+  "query": {
+   "queryState": {
+    "Category": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "vehicles"
+          }
+         },
+         "Property": "Vehicle"
+        }
+       },
+       "queryRef": "vehicles.Vehicle",
+       "nativeQueryRef": "Vehicle"
+      }
+     ]
+    },
+    "Y": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "trips"
+          }
+         },
+         "Property": "Total FASTag Toll"
+        }
+       },
+       "queryRef": "trips.Total FASTag Toll",
+       "nativeQueryRef": "Total FASTag Toll"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

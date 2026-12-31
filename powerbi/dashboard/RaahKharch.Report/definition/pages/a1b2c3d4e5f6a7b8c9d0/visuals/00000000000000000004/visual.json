@@ -1,0 +1,37 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "00000000000000000004",
+ "position": {
+  "x": 965,
+  "y": 20,
+  "z": 4,
+  "width": 295,
+  "height": 130,
+  "tabOrder": 4
+ },
+ "visual": {
+  "visualType": "cardVisual",
+  "query": {
+   "queryState": {
+    "Data": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "trips"
+          }
+         },
+         "Property": "FASTag Saving"
+        }
+       },
+       "queryRef": "trips.FASTag Saving",
+       "nativeQueryRef": "FASTag Saving"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "name": "RaahKharch Forest Route",
+ "dataColors": [
+  "#BEF264",
+  "#FCD34D",
+  "#6EE7B7",
+  "#93C5FD",
+  "#F0ABFC",
+  "#FDBA74"
+ ],
+ "background": "#0B1F14",
+ "foreground": "#FFFFFF",
+ "tableAccent": "#BEF264",
+ "visualStyles": {
+  "page": {
+   "*": {
+    "background": [
+     {
+      "color": {
+       "solid": {
+        "color": "#0B1F14"
+       }
+      },
+      "transparency": 0
+     }
+    ]
+   }
+  },
+  "*": {
+   "*": {
+    "background": [
+     {
+      "color": {
+       "solid": {
+        "color": "#0B1F14"
+       }
+      },
+      "transparency": 0
+     }
+    ]
+   }
+  }
+ }
+}

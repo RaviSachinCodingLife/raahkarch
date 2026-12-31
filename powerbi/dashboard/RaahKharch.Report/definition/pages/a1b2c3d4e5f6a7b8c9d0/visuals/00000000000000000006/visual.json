@@ -1,0 +1,55 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "00000000000000000006",
+ "position": {
+  "x": 650,
+  "y": 170,
+  "z": 6,
+  "width": 610,
+  "height": 330,
+  "tabOrder": 6
+ },
+ "visual": {
+  "visualType": "donutChart",
+  "query": {
+   "queryState": {
+    "Category": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "vehicles"
+          }
+         },
+         "Property": "Vehicle"
+        }
+       },
+       "queryRef": "vehicles.Vehicle",
+       "nativeQueryRef": "Vehicle"
+      }
+     ]
+    },
+    "Y": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "trips"
+          }
+         },
+         "Property": "Total Trips"
+        }
+       },
+       "queryRef": "trips.Total Trips",
+       "nativeQueryRef": "Total Trips"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

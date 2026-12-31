@@ -1,0 +1,5 @@
+Total Trips = COUNTROWS(trips)
+Total FASTag Toll = SUM(trips[FastagToll])
+Total UPI Toll = SUM(trips[UpiToll])
+FASTag Saving = [Total UPI Toll] - [Total FASTag Toll]
+Avg Toll per Km = DIVIDE([Total FASTag Toll], SUM(trips[DistanceKm]))
